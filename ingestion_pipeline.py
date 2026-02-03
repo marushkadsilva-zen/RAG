@@ -86,7 +86,7 @@ def main():
     print("Main Function")
 
     documents =load_documents(docs_path="docs")
-    
+
     chunks=split_documents(documents)
 
     vectorstore= create_vector_store(chunks)
